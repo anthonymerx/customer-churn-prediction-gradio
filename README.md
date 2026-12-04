@@ -150,7 +150,7 @@ The Gradio app provides an interactive interface for predicting customer churn. 
 
 The Gradio app is also deployed on Hugging Face Spaces for easy access:
 
-https://huggingface.co/spaces/antonsoloviev/customer-churn-prediction-gradio
+https://huggingface.co/spaces/tonymerx/customer-churn-prediction-gradio
 
 ## Future Work
 *   Further hyperparameter tuning to improve model performance.
@@ -170,7 +170,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## Author
 
-Anton Soloviev - UpWork: https://www.upwork.com/freelancers/~01b9d171164a005062
+Anthony Mercer - UpWork: https://www.upwork.com/freelancers/~01b9d171164a005062
 
 
 
