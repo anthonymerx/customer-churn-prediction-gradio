@@ -118,8 +118,8 @@ You will also need to download the Telco Customer Churn dataset from Kaggle and 
 
 1. Clone the repository:
   ```bash
-  git clone https://github.com/antonsoo/customer-churn-prediction-gradio
-  cd https://github.com/antonsoo/customer-churn-prediction-gradio
+  git clone https://github.com/anthonymerx/customer-churn-prediction-gradio
+  cd customer-churn-prediction-gradio
   ```
 
 2. Install the required libraries:
@@ -134,8 +134,8 @@ You will also need to download the Telco Customer Churn dataset from Kaggle and 
 
 4. Clone the repository:
   ```bash
-  git clone https://github.com/antonsoo/customer-churn-prediction-gradio
-  cd https://github.com/antonsoo/customer-churn-prediction-gradio
+  git clone https://github.com/anthonymerx/customer-churn-prediction-gradio
+  cd customer-churn-prediction-gradio
   ```
 
 5. Execute the cells: Run the cells in the notebook sequentially, following the instructions in the comments.
